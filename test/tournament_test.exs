@@ -208,7 +208,7 @@ defmodule TournamentTest do
     assert Tournament.tally(input) == expected
   end
 
-  @tag :pending
+  # @tag :pending
   test "mostly invalid lines" do
     # Invalid input lines in an otherwise-valid game still results in valid
     # output.
